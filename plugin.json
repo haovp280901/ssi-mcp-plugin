@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ssi-mcp",
+  "displayName": "SSI Market Data",
+  "version": "1.0.0",
+  "description": "Connect Antigravity to the official SSI MCP server for Vietnam stock market data, financial statements, valuation ratios, and SSI Research (SSI100).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Analyze FPT's latest financial health, valuation ratios, and SSI Research FA/TA ratings",
+    "Compare VCB and BID on valuation, profitability, and 6-month price performance",
+    "Show today's VN-Index performance and the top 10 HOSE gainers this week"
+  ],
+  "author": {
+    "name": "haovp280901",
+    "url": "https://github.com/haovp280901"
+  },
+  "homepage": "https://mcp.ssi.com.vn/docs/",
+  "repository": "https://github.com/haovp280901/ssi-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ssi",
+    "vietnam",
+    "stocks",
+    "vnindex",
+    "hose",
+    "hnx",
+    "upcom",
+    "equities",
+    "finance",
+    "mcp"
+  ]
+}
